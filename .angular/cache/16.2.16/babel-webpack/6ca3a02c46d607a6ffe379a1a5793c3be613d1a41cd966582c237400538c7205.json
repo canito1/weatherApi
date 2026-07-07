@@ -1,0 +1,1 @@
+{"ast":null,"code":"export const environment = {\n  production: false,\n  // Registra una cuenta en https://www.weatherapi.com/ y coloca aquí tu API Key\n  weatherApiKey: 'dd43980123444931ae831149260707',\n  weatherApiBaseUrl: 'http://api.weatherapi.com/v1'\n};","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

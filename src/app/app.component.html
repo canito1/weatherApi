@@ -1,0 +1,24 @@
+<div style="max-width:600px;margin:24px auto;font-family:Arial,Helvetica,sans-serif">
+  <h2>Consulta el clima</h2>
+
+  <div>
+    <input [(ngModel)]="city" placeholder="Ej: Lima" style="padding:8px;width:70%" />
+    <button (click)="search()" style="padding:8px 12px;margin-left:8px">Buscar</button>
+  </div>
+
+  <div *ngIf="loading" style="margin-top:12px">Cargando...</div>
+  <div *ngIf="error" style="color:#a00;margin-top:12px">{{ error }}</div>
+
+  <div *ngIf="weather" style="margin-top:16px;border:1px solid #ddd;padding:12px;border-radius:6px">
+    <h3>{{ weather.location.name }}, {{ weather.location.country }}</h3>
+    <div style="display:flex;align-items:center;gap:12px">
+      <img [src]="weather.current.condition.icon" alt="icon" />
+      <div>
+        <div><strong>Temperatura:</strong> {{ weather.current.temp_c }} °C</div>
+        <div><strong>Estado:</strong> {{ weather.current.condition.text }}</div>
+        <div><strong>Humedad:</strong> {{ weather.current.humidity }}%</div>
+        <div><strong>Viento:</strong> {{ weather.current.wind_kph }} kph</div>
+      </div>
+    </div>
+  </div>
+</div>

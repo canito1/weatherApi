@@ -1,0 +1,8 @@
+node_modules/
+dist/
+out-tsc/
+.env
+.idea/
+.vscode/
+coverage/
+/*.log
